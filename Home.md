@@ -1,4 +1,4 @@
-Welcome to the CM-Industries wiki!
+Welcaume to the CM-Industries wiki!
 ***
 The following text will be in french because it's better for eveyone who works in the groupe.
 # Bienvenue chez CM-Industries
