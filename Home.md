@@ -1,4 +1,4 @@
-Welkomen to the CM-Industries wiki!
+Welkomen to the CM-Industries oui qui!
 ***
 The following testo sta scrivato in french потому что так лучше для всех who works in the 团体.
 # Bienvenue chez CM-Industries
